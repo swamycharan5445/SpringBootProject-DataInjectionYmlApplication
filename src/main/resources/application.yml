@@ -1,0 +1,9 @@
+emp:
+  aa:
+    sal: '25000'
+    name: swamy
+    addrs: bethapudi
+    id: '526'
+spring:
+  application:
+    name: BootProj07-DataInjectionYmlApplication
